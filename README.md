@@ -6,16 +6,17 @@ Free PDF editor for Windows, by BT xTech Sdn Bhd.
 
 ## Download
 
-Open **[Releases](../../releases/latest)** and download one of the two installers:
+Open **[Releases](../../releases/latest)** and download **`BT-xPDF-Studio-Installer-<version>.exe`**, then run it:
 
-- **`BTxPDFStudio-win.msi`**: step-by-step setup. Read and accept the terms of use, install for yourself or for everyone on the PC, and choose the install folder.
-- **`BTxPDFStudio-win-Setup.exe`**: one-click install for your own Windows account. No admin rights needed.
+1. Choose **Install for all users** (recommended, asks for admin approval) or **Install for me only**.
+2. Read and accept the terms of use.
+3. Keep the default folder `C:\Program Files\BT xPDF Studio`, or click **Browse** to choose another one.
 
 Notes:
 
 - Windows 10 / 11 (64-bit).
-- After installing, the Start Menu has a **BT xPDF Studio** folder with the app and an **Uninstall** shortcut.
-- The app updates itself: when a new version is out it asks you, and one click installs it.
+- After installing, the Start Menu has a **BT xPDF Studio** folder with the app and **Uninstall BT xPDF Studio**. You can also uninstall from Settings > Apps.
+- The app updates itself: when a new version is out it asks you, and one click installs it (no admin prompt).
 - If Windows shows "Windows protected your PC" the first time, click **More info → Run anyway**.
 - If you installed an earlier version (BTX PDF Studio, before 1.4.0), uninstall it first (Settings > Apps), then install the new version.
 
@@ -49,16 +50,17 @@ Support: support@btxtech.my
 
 ## 下载
 
-打开 **[Releases](../../releases/latest)**，下载以下其中一个安装包：
+打开 **[Releases](../../releases/latest)**，下载 **`BT-xPDF-Studio-Installer-<版本>.exe`**，双击安装：
 
-- **`BTxPDFStudio-win.msi`**：安装向导，一步一步安装。会先显示使用条款，接受后才能继续；可以选只给自己装或给这台电脑所有人装，也可以自己选安装文件夹。
-- **`BTxPDFStudio-win-Setup.exe`**：一键安装到你自己的 Windows 账户，不需要管理员权限。
+1. 选择 **为所有用户安装**（推荐，需要管理员同意）或 **只为我安装**。
+2. 阅读并接受使用条款。
+3. 安装文件夹默认是 `C:\Program Files\BT xPDF Studio`，也可以按 **Browse** 选别的文件夹。
 
 说明：
 
 - 支持 Windows 10 / 11（64 位）。
-- 装好后，开始菜单里会有一个 **BT xPDF Studio** 文件夹，里面有程序和 **卸载（Uninstall）** 快捷方式。
-- 软件会自动检查更新，有新版本时会提示你，一键安装。
+- 装好后，开始菜单里会有一个 **BT xPDF Studio** 文件夹，里面有程序和 **Uninstall BT xPDF Studio**（卸载）。也可以在「设置 > 应用」卸载。
+- 软件会自动检查更新，有新版本时会提示你，一键安装（不用管理员权限）。
 - 第一次安装时如果 Windows 提示「Windows 已保护你的电脑」，点 **更多信息 → 仍要运行**。
 - 如果之前装过旧版（BTX PDF Studio，1.4.0 之前），请先到「设置 > 应用」卸载，再安装新版。
 
