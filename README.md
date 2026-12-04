@@ -10,7 +10,7 @@ Open **[Releases](../../releases/latest)** and download **`BT-xPDF-Studio-Instal
 
 1. Choose **Install for all users** (recommended, asks for admin approval) or **Install for me only**.
 2. Read and accept the terms of use.
-3. Keep the default folder `C:\Program Files\BT xPDF Studio`, or click **Browse** to choose another one.
+3. Keep the default folder `C:\Program Files\BT xTech\BT xPDF Studio`, or click **Browse** to choose another one.
 
 Notes:
 
@@ -19,6 +19,7 @@ Notes:
 - The app updates itself: when a new version is out it asks you, and one click installs it (no admin prompt).
 - If Windows shows "Windows protected your PC" the first time, click **More info → Run anyway**.
 - If you installed an earlier version (BTX PDF Studio, before 1.4.0), uninstall it first (Settings > Apps), then install the new version.
+- All BT xTech apps install into one `BT xTech` folder. A copy installed before 1.5.1 stays where it is; to move it, uninstall it first, then install again.
 
 ## Features
 
@@ -54,7 +55,7 @@ Support: support@btxtech.my
 
 1. 选择 **为所有用户安装**（推荐，需要管理员同意）或 **只为我安装**。
 2. 阅读并接受使用条款。
-3. 安装文件夹默认是 `C:\Program Files\BT xPDF Studio`，也可以按 **Browse** 选别的文件夹。
+3. 安装文件夹默认是 `C:\Program Files\BT xTech\BT xPDF Studio`，也可以按 **Browse** 选别的文件夹。
 
 说明：
 
@@ -63,6 +64,7 @@ Support: support@btxtech.my
 - 软件会自动检查更新，有新版本时会提示你，一键安装（不用管理员权限）。
 - 第一次安装时如果 Windows 提示「Windows 已保护你的电脑」，点 **更多信息 → 仍要运行**。
 - 如果之前装过旧版（BTX PDF Studio，1.4.0 之前），请先到「设置 > 应用」卸载，再安装新版。
+- BT xTech 的软件都装在同一个 `BT xTech` 文件夹里。1.5.1 之前装的会留在原来的位置；想搬过去，先卸载再重新安装。
 
 ## 功能
 
